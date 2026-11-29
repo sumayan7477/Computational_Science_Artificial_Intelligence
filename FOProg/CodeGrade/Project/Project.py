@@ -269,12 +269,12 @@ def count_money():
     total_cents = 0
     for row in read_rows(TRANSACTIONS_FILE):
         if len(row)<6:
-            print("Skipping a broken row in " + TRANSACTIONS_FILES)
+            print("Skipping a broken row in " + TRANSACTIONS_FILE)
             continue
         try:
             total_cents = total_cents + round(float(row[5])*100)
         except ValueError:
-            print("Skipping a broken row in " + TRANSACTIONS_FILES)
+            print("Skipping a broken row in " + TRANSACTIONS_FILE)
     print("The total amount of money is " + cents_to_text(total_cents) + "euros")
 
 #menu for options
